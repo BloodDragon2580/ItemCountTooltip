@@ -1,6 +1,6 @@
-## Interface: 120100, 120007, 120005, 120105, 120107
+## Interface: 120100, 120007, 120005, 120105, 120107, 120200
 ## Title: |cffd6266cItemCountTooltip|r
-## Version: 14.5
+## Version: 14.6
 ## Notes: ItemCountTooltip
 ## Author: BloodDragon2580
 ## SavedVariables: ICT_DB
